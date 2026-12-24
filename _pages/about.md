@@ -20,7 +20,7 @@ Before that, I did my PhD at [IMT Atlantique](https://www.imt-atlantique.fr) in 
 
 ## Research topics
 
-- **Foundation models for plants.** Self-supervised learning on large citizen science collections, and what these models bring to species, variety and disease identification.
+- **Foundation models for plants.** Self-supervised learning on large citizen science collections, and what these models bring to species, crop variety and disease identification, within the French project [Pl@ntAgroEco](https://www.cirad.fr/en/cirad-news/news/2026/identifying-plant-diseases).
 - **Compact and efficient models.** Distilling large models into small ones that can run on a phone, and binary codes for searching millions of observations.
 - **Multimodal learning for biodiversity monitoring.** Bringing together plant images, camera traps, bioacoustics, environmental DNA (eDNA) and other sources, within the European project [BEAGLE](https://beagle-project.eu/).
 
