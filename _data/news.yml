@@ -1,8 +1,6 @@
 # News shown on the home page, newest first. Markdown works in "text".
 - date: "Dec 2026"
   text: "We released **Pl@ntDINO**, a self-supervised foundation model for plant images. [Read the post](/posts/plantdino/)."
-- date: "Sep 2026"
-  text: "The overview of [PlantCLEF 2026](https://ceur-ws.org/Vol-4283/paper320.pdf), which I helped organise, is out in the CLEF working notes."
 - date: "Jul 2026"
   text: "[Self-Supervised Learning as Discrete Communication](https://proceedings.mlr.press/v306/zaher26a.html), with Kawtar Zaher, is published at ICML 2026."
 - date: "Jun 2026"
