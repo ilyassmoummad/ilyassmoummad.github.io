@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Ilyass Moummad"
 title_separator          : "-"
 name                     : &name "Ilyass Moummad"
-description              : &description "PhD @ IMT Atlantique"
+description              : &description "Ilyass Moummad, researcher at Pl@ntNet: foundation models and self-supervised learning for plants, biodiversity monitoring and agriculture."
 url                      : https://ilyassmoummad.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ilyassmoummad/ilyassmoummad.github.io"
@@ -22,12 +22,12 @@ repository               : "ilyassmoummad/ilyassmoummad.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "south_park-me.png"
+  avatar           : "avatar.png" # square picture in /images/
   name             : "Ilyass Moummad"
   pronouns         : # example: "she/her"  
-  bio              : "Post-doctoral researcher @ INRIA, IROKO team, Montpellier."
-  location         : "Montpellier"
-  employer         : "INRIA"
+  bio              : "Researcher at Pl@ntNet. Foundation models for biodiversity monitoring and agriculture."
+  location         : "Montpellier, France"
+  employer         : "Inria, IROKO team" # change to "CIRAD" when the new position starts
   uri              : # URL
   email            : "mr.ilyassmoummad@gmail.com" 
 
@@ -35,7 +35,7 @@ author:
   # arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=2hA2XZcAAAAJ"
   # impactstory      : # URL
-  # orcid            : "https://orcid.org/0009-0003-2925-2500"
+  orcid            : "https://orcid.org/0009-0003-2925-2500"
   # semantic         : # URL
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   # researchgate     : # URL
@@ -88,7 +88,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
@@ -131,7 +131,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : &twitter "MoummadIlyass"
 facebook:
   username               :
   app_id                 :
@@ -143,6 +143,12 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://scholar.google.com/citations?user=2hA2XZcAAAAJ"
+    - "https://orcid.org/0009-0003-2925-2500"
+    - "https://github.com/ilyassmoummad"
+    - "https://www.linkedin.com/in/ilyass-moummad"
+    - "https://bsky.app/profile/ilyassmoummad.bsky.social"
+    - "https://x.com/MoummadIlyass"
 
 
 # Analytics
@@ -184,6 +190,36 @@ exclude:
   - README
   - tmp
   - vendor
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - docker-compose.yaml
+  - _config_docker.yml
+  - CONTRIBUTING.md
+  # Example content that came with the academicpages template
+  - _posts/2012-08-14-blog-post-1.md
+  - _posts/2013-08-14-blog-post-2.md
+  - _posts/2014-08-14-blog-post-3.md
+  - _posts/2015-08-14-blog-post-4.md
+  - _posts/2199-01-01-future-post.md
+  - _pages/archive-layout-with-content.md
+  - _pages/collection-archive.html
+  - _pages/category-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
 keep_files:
   - .git
   - .svn
@@ -214,16 +250,15 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false   # template examples only; set to true once you add your own
     permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
+    output: false   # shown on /publications/ and the home page, no page per paper
   portfolio:
-    output: true
+    output: false   # template examples only; set to true once you add your own
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false   # template examples only; set to true once you add your own
     permalink: /:collection/:path/
 
 
@@ -239,7 +274,7 @@ defaults:
       read_time: true
       comments: true
       share: true
-      related: true
+      related: false
   # _pages
   - scope:
       path: ""
@@ -294,7 +329,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: Etc/UTC # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/Paris # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
@@ -327,7 +362,7 @@ whitelist:
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
-  type: liquid
+  type:
   path: /categories/
 tag_archive:
   type: liquid

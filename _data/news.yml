@@ -1,0 +1,11 @@
+# News shown on the home page, newest first. Markdown works in "text".
+- date: "Dec 2026"
+  text: "We released **Pl@ntDINO**, a self-supervised foundation model for plant images. [Read the post](/posts/plantdino/)."
+- date: "Sep 2026"
+  text: "The overview of [PlantCLEF 2026](https://ceur-ws.org/Vol-4283/paper320.pdf), which I helped organise, is out in the CLEF working notes."
+- date: "Jul 2026"
+  text: "[Self-Supervised Learning as Discrete Communication](https://proceedings.mlr.press/v306/zaher26a.html), with Kawtar Zaher, is published at ICML 2026."
+- date: "Jun 2026"
+  text: "Two papers on searching wildlife observations at IJCNN 2026 in Maastricht: [from text](https://arxiv.org/abs/2601.22783) and [from bird sounds](https://arxiv.org/abs/2602.00681)."
+- date: "May 2026"
+  text: "Two papers at ICASSP 2026: [Domain-Invariant Representation Learning of Bird Sounds](https://arxiv.org/abs/2409.08589) and [Hashing-Baseline](https://arxiv.org/abs/2509.14427)."

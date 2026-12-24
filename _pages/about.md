@@ -2,17 +2,39 @@
 permalink: /
 title: "Ilyass Moummad"
 author_profile: true
+description: "Ilyass Moummad, researcher at Pl@ntNet in Montpellier: foundation models and self-supervised learning for plants, biodiversity monitoring and agriculture."
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am Ilyass Moummad, I began a post-doctoral position at Inria, IROKO team, in March 2025, where my research focus on representation learning of plant images.
+I am a researcher working on AI for biodiversity at [Pl@ntNet](https://plantnet.org), in Montpellier. I build foundation models that learn from the images people take of plants, mostly without labels, and that can then be used for species identification, plant health and agriculture.
 
-I hold a PhD in Deep Learning for Bioacoustics. My doctoral work centered on species recognition through sounds under conditions such as limited data availability, few annotations, new species, and domain shifts. I completed my PhD at [IMT Atlantique](www.imt-atlantique.fr/) within the [BRAIn Team](https://www.imt-atlantique.fr/en/research-innovation/teams/brain). My research interests include representation learning, multi-modal learning, few-shot learning, computer vision, and machine listening. I am particularly keen on leveraging recent advancements in Deep Learning to address ecological challenges. 
+Since March 2025 I have been a postdoctoral researcher at [Inria](https://www.inria.fr), in the IROKO team, working with Alexis Joly and with colleagues at CIRAD and AMAP. My postdoc ends in December 2026, and I will soon join [CIRAD](https://www.cirad.fr) as a permanent researcher, where I will continue to work on Pl@ntNet.
 
-**Publications**
+Before that, I did my PhD at [IMT Atlantique](https://www.imt-atlantique.fr) in Brest, in the [BRAIn team](https://www.imt-atlantique.fr/en/research-innovation/teams/brain), on recognising species from their sounds when only a few examples are available.
 
-<iframe src="https://haltools.archives-ouvertes.fr/Public/afficheRequetePubli.php?auteur_exp=Ilyass+Moummad&CB_auteur=oui&CB_titre=oui&CB_article=oui&langue=Anglais&tri_exp=annee_publi&tri_exp2=typdoc&tri_exp3=date_publi&ordre_aff=TA&Fen=Aff&css=../css/VisuRubriqueEncadre.css" width="100%" height="300" frameborder="0"></iframe>
+## Latest post
 
----
+{% for post in site.posts limit:1 %}{% include post-item.html %}{% endfor %}
+
+## Research topics
+
+- **Foundation models for plants.** Self-supervised learning on large citizen science collections, and what these models bring to species, variety and disease identification.
+- **Compact and efficient models.** Distilling large models into small ones that can run on a phone, and binary codes for searching millions of observations.
+- **Sound and multimodal learning.** Bird, frog and other animal sounds, and links between sound, image and text.
+
+## News
+
+<ul class="news">
+{% for item in site.data.news %}<li><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>
+{% endfor %}</ul>
+
+## Selected publications
+
+{% assign pubs = site.publications | where: "selected", true | sort: "date" | reverse %}
+<ul class="pub-list">
+{% for pub in pubs %}{% include publication-item.html compact=true %}{% endfor %}
+</ul>
+
+[All publications](/publications/)

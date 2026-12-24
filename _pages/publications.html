@@ -3,34 +3,38 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+description: "Publications of Ilyass Moummad on self-supervised learning, plant identification, bioacoustics and multimodal retrieval."
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+{% comment %}
+  Papers are sorted into the two sections automatically: a paper is in the main
+  section if "authors" starts with "Ilyass Moummad" or marks him with an asterisk.
+{% endcomment %}
+<p>Papers where I am first or co-first author, then <a href="#collaborations">collaborations</a>. An asterisk (*) marks equal contribution. Also on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
 
-{% include base_path %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign current_year = "" %}
+{% for pub in pubs %}
+  {% assign first_author = pub.authors | split: "," | first %}
+  {% if first_author contains "Ilyass Moummad" or pub.authors contains "Ilyass Moummad*" %}
+    {% assign year = pub.date | date: "%Y" %}
+    {% if year != current_year %}
+      {% unless current_year == "" %}</ul>{% endunless %}
+      <h2 class="pub-year" id="y{{ year }}">{{ year }}</h2>
+      <ul class="pub-list">
+      {% assign current_year = year %}
+    {% endif %}
+    {% include publication-item.html %}
+  {% endif %}
+{% endfor %}
+</ul>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<h2 id="collaborations">Collaborations</h2>
+<ul class="pub-list">
+{% for pub in pubs %}
+  {% assign first_author = pub.authors | split: "," | first %}
+  {% unless first_author contains "Ilyass Moummad" or pub.authors contains "Ilyass Moummad*" %}
+    {% include publication-item.html compact=true %}
+  {% endunless %}
+{% endfor %}
+</ul>

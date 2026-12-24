@@ -1,0 +1,7 @@
+{% comment %} One publication. Expects "pub". {% endcomment %}
+<li class="pub">
+  <p class="pub__title"><a href="{{ pub.paperurl }}">{{ pub.title }}</a></p>
+  <p class="pub__authors">{{ pub.authors | replace: "Ilyass Moummad", "<strong>Ilyass Moummad</strong>" }}</p>
+  <p class="pub__meta"><span class="pub__venue">{{ pub.venue }}</span>{% if pub.arxiv %} <a href="{{ pub.arxiv }}">arXiv</a>{% endif %}{% if pub.code %} <a href="{{ pub.code }}">Code</a>{% endif %}{% if pub.model %} <a href="{{ pub.model }}">Model</a>{% endif %}{% if pub.website %} <a href="{{ pub.website }}">Project page</a>{% endif %}{% if pub.post %} <a href="{{ pub.post }}">Post</a>{% endif %}</p>
+  {% unless include.compact %}<details class="pub__summary"><summary>Summary</summary>{{ pub.content | markdownify }}</details>{% endunless %}
+</li>
