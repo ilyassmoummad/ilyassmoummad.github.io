@@ -88,7 +88,7 @@ Centre François Baclesse, Caen.
 <li><span class="cv-date">2026</span><span>Contribution to PlantCLEF (LifeCLEF), multi-species plant recognition</span></li>
 <li><span class="cv-date">2026</span><span>Webinar talk, <em>Learning Plant Image Representations without Labels</em>, Webinar on Computer Vision and Plant Disease</span></li>
 <li><span class="cv-date">2025 – 2026</span><span>Contribution to BioDCASE, detection of whale vocalisations</span></li>
-<li><span class="cv-date">2025 – 2026</span><span>Reviewer for ICASSP, NeurIPS, ICLR, ICML, CVPR and IJCNN</span></li>
+<li><span class="cv-date">2025 – 2027</span><span>Reviewer for ICASSP, NeurIPS, ICLR, ICML, CVPR and IJCNN, including ICASSP 2027 and CVPR 2027</span></li>
 <li><span class="cv-date">2024</span><span>Member of the BumbleBuzz project, WILDLABS Awards 2024</span></li>
 <li><span class="cv-date">2023</span><span>Jury award, DCASE 2023 challenge, few-shot bioacoustic detection</span></li>
 </ul>
@@ -102,7 +102,7 @@ Centre François Baclesse, Caen.
 
 ## Skills
 
-- **Research:** visual foundation models, self-supervised and contrastive learning, Vision Transformers, fine-grained recognition, few-shot learning, domain adaptation and generalisation, distillation, image retrieval, multimodal representations
+- **Research:** visual foundation models, self-supervised and contrastive learning, fine-grained recognition, few-shot learning, domain adaptation and generalisation, distillation, image retrieval, multimodal representations
 - **Tools:** Python, PyTorch, Transformers, Keras; R, MATLAB, C
 - **Languages:** French, English, Arabic
 

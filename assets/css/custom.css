@@ -156,3 +156,9 @@ div.highlighter-rouge::before, figure.highlight::before { display: none; }
   .highlight .s, .highlight .s1, .highlight .s2 { color: #e3c17d !important; }
   .highlight .c, .highlight .c1 { color: #93a199 !important; }
 }
+
+/* Larger photo next to the name on phones */
+@media (max-width: 924px) {
+  .author__avatar { width: 64px; }
+  .author__avatar img { width: 64px; height: 64px; }
+}

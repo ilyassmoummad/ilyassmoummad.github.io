@@ -22,7 +22,7 @@ repository               : "ilyassmoummad/ilyassmoummad.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "avatar.png" # square picture in /images/
+  avatar           : "profile.jpg" # square picture in /images/
   name             : "Ilyass Moummad"
   pronouns         : # example: "she/her"  
   bio              : "Researcher at Pl@ntNet. Foundation models for biodiversity monitoring and agriculture."
