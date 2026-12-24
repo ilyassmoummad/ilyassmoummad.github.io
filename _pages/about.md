@@ -2,13 +2,13 @@
 permalink: /
 title: "Ilyass Moummad"
 author_profile: true
-description: "Ilyass Moummad, researcher at Pl@ntNet in Montpellier: foundation models and self-supervised learning for plants, biodiversity monitoring and agriculture."
+description: "Ilyass Moummad, researcher at Pl@ntNet in Montpellier. Foundation models for biodiversity monitoring and agriculture."
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a researcher working on AI for biodiversity at [Pl@ntNet](https://plantnet.org), in Montpellier. I build foundation models that learn from the images people take of plants, mostly without labels, and that can then be used for species identification, plant health and agriculture.
+I am a researcher at [Pl@ntNet](https://plantnet.org), in Montpellier. I work on foundation models for biodiversity monitoring and agriculture. These models learn from millions of plant images, mostly without labels. The same model can then help identify wild species, survey the plants growing in a plot, tell crop varieties apart or recognise plant diseases.
 
 Since March 2025 I have been a postdoctoral researcher at [Inria](https://www.inria.fr), in the IROKO team, working with Alexis Joly and with colleagues at CIRAD and AMAP. My postdoc ends in December 2026, and I will soon join [CIRAD](https://www.cirad.fr) as a permanent researcher, where I will continue to work on Pl@ntNet.
 

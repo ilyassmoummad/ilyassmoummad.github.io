@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Ilyass Moummad"
 title_separator          : "-"
 name                     : &name "Ilyass Moummad"
-description              : &description "Ilyass Moummad, researcher at Pl@ntNet: foundation models and self-supervised learning for plants, biodiversity monitoring and agriculture."
+description              : &description "Ilyass Moummad, researcher at Pl@ntNet. Foundation models for biodiversity monitoring and agriculture."
 url                      : https://ilyassmoummad.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ilyassmoummad/ilyassmoummad.github.io"
@@ -29,13 +29,13 @@ author:
   location         : "Montpellier, France"
   employer         : "Inria, IROKO team" # change to "CIRAD" when the new position starts
   uri              : # URL
-  email            : "mr.ilyassmoummad@gmail.com" 
+  email            : "ilyass.moummad@inria.fr" 
 
   # Academic websites
   # arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=2hA2XZcAAAAJ"
   # impactstory      : # URL
-  orcid            : "https://orcid.org/0009-0003-2925-2500"
+  # orcid            : # URL
   # semantic         : # URL
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   # researchgate     : # URL
@@ -144,7 +144,6 @@ social:
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
     - "https://scholar.google.com/citations?user=2hA2XZcAAAAJ"
-    - "https://orcid.org/0009-0003-2925-2500"
     - "https://github.com/ilyassmoummad"
     - "https://www.linkedin.com/in/ilyass-moummad"
     - "https://bsky.app/profile/ilyassmoummad.bsky.social"
