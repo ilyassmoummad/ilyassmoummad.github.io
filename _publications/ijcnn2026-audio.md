@@ -6,6 +6,7 @@ authors: "Ilyass Moummad, Marius Miron, Lukas Rauch, David Robinson, Alexis Joly
 venue: "IJCNN 2026"
 topic: multimodal
 paperurl: "https://arxiv.org/abs/2602.00681"
+code: "https://github.com/ilyassmoummad/audiobioclip"
 ---
 
 Retrieves images of a bird species from a recording of its sound. Text serves as the bridge between the two, so no paired audio and image data is needed for training.
